@@ -1,6 +1,6 @@
 cask "featherview" do
-  version "1.0.0"
-  sha256 "0033cc4d90186f816f14985b8be105c4aa4278ed2750b8f06cf9c6062cef055b"
+  version "1.0.1"
+  sha256 "565b6b4cfa088c461e6c6a2495ed399828b7c5b67ce2e4304365435d380495a2"
 
   url "https://github.com/BradZhone/FeatherView/releases/download/v#{version}/FeatherView-#{version}-macos-universal.zip"
   name "FeatherView"
