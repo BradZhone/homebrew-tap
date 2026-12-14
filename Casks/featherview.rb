@@ -1,11 +1,11 @@
 cask "featherview" do
-  version "1.0.1"
-  sha256 "565b6b4cfa088c461e6c6a2495ed399828b7c5b67ce2e4304365435d380495a2"
+  version "1.0.2"
+  sha256 "15fea457d97777571a069e8c528e0e8c2b8175a85d427e777b86c5e64d7dbe46"
 
   url "https://github.com/BradZhone/FeatherView/releases/download/v#{version}/FeatherView-#{version}-macos-universal.zip"
   name "FeatherView"
   desc "Native workspace for reading, previewing and quick edits"
-  homepage "https://github.com/BradZhone/FeatherView"
+  homepage "https://bradzhone.com/en/p/featherview"
 
   livecheck do
     url :url
