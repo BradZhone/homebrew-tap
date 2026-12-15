@@ -1,6 +1,6 @@
 cask "mopsy" do
-  version "1.4.0"
-  sha256 "782ef8ac47715892e20581baf5b1e53220d8a7148ce115bd1d4fcd638663b2df"
+  version "1.5.0"
+  sha256 "466f680f10606aeefd0e6bf8cd2272372db7cb28b2e2142967ffabb918aaa1d0"
 
   url "https://github.com/BradZhone/mopsy/releases/download/v#{version}/Mopsy-#{version}.zip"
   name "Mopsy"
